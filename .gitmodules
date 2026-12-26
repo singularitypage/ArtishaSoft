@@ -1,0 +1,32 @@
+[submodule "Android/ArtishaVPN"]
+	path = Android/ArtishaVPN
+	url = https://github.com/singularitypage/ArtishaVPN-Android.git
+	branch = main
+[submodule "Android/ArtishaVPN-Engineer"]
+	path = Android/ArtishaVPN-Engineer
+	url = https://github.com/singularitypage/ArtishaVPN-Engineer.git
+	branch = main
+[submodule "Android/ArtishaGlow"]
+	path = Android/ArtishaGlow
+	url = https://github.com/singularitypage/ArtishaGlow.git
+	branch = main
+[submodule "Android/ArtishaVPN-Updates"]
+	path = Android/ArtishaVPN-Updates
+	url = https://github.com/singularitypage/ArtishaVPN-updates.git
+	branch = main
+[submodule "Windows/ArtishaConnect"]
+	path = Windows/ArtishaConnect
+	url = https://github.com/singularitypage/ArtishaConnect-Desktop.git
+	branch = main
+[submodule "Windows/ArtishaGlow"]
+	path = Windows/ArtishaGlow
+	url = https://github.com/singularitypage/ArtishaGlow.git
+	branch = main
+[submodule "Windows/JKBMS-Monitor"]
+	path = Windows/JKBMS-Monitor
+	url = https://github.com/singularitypage/jkbms-monitor.git
+	branch = main
+[submodule "Linux/ArtishaConnect"]
+	path = Linux/ArtishaConnect
+	url = https://github.com/singularitypage/ArtishaConnect-Desktop.git
+	branch = main
