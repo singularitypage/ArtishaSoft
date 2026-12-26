@@ -36,7 +36,6 @@ git clone --recurse-submodules https://github.com/singularitypage/ArtishaSoft.gi
 ## Сайты — отдельно от ПО
 
 - [Singularity](https://github.com/singularitypage/Singularity) — официальный сайт романа «Сингулярность».
-- [FinalHoursOfSingularity](https://github.com/singularitypage/FinalHoursOfSingularity) — сайт-компаньон книги.
 - [ArtishaVPN-Site](https://github.com/singularitypage/ArtishaVPN-Site) — сайт и личный кабинет ArtishaVPN; отдельный проект и отдельный репозиторий.
 - [ArtishaVPN-Updates](https://github.com/singularitypage/ArtishaVPN-updates) — релизы Android.
 - [ArtishaConnect-Desktop Releases](https://github.com/singularitypage/ArtishaConnect-Desktop/releases) — релизы Windows и Linux.
